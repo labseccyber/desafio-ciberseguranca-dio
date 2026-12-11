@@ -1,7 +1,7 @@
 # Projeto Prático — Descoberta de Contas, Compartilhamentos e Testes de Senha (DIO)
 
 **Autor:** Cyber Carlos B  
-**Especialista em Cibersegurança:** Carlos Biajoni
+**Especialista em Cibersegurança:** Carlos B
 
 ## Sobre o Projeto
 Este projeto documenta uma prática de laboratório controlado realizada no âmbito do curso de Cibersegurança da DIO. O objetivo foi observar como um computador na rede vulnerável  pode revelar informações sobre pastas partilhadas e contas de utilizador, e demonstrar como senhas fracas ou repetidas facilitam o acesso indevido a sistemas e páginas de entrada quando não existem proteções adequadas. Foi realizada utilizando a maquina vulnerável Metasploitable 2 direcionada pela aula.
